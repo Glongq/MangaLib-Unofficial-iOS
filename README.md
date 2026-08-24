@@ -1,2 +1,22 @@
-# MangaLib-Unofficial-iOS
-Unofficial MangaLib client for iOS. Open-source third-party project
+# MangaLib Unofficial iOS
+
+Неофициальный клиент MangaLib для iOS.
+Сделан потому, что официального клиента MangaLib для iOS нет. Проект не связан с MangaLib и не выдаёт себя за официальное приложение.
+Приложение предназначено для самостоятельной установки через sideloading. 
+Возможности:
+- каталог MangaLib
+- поиск
+- информация о тайтлах
+- главы
+- чтение
+- авторизация
+- избранное
+- история
+
+Требования:
+- iOS 26+
+- Xcode 26+
+
+Установка:
+Готовый IPA находится в Releases. Установка sideloadly
+Также можно собрать приложение самостоятельно из исходников через Xcode.
